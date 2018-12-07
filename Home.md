@@ -8,5 +8,7 @@
 
 `pipenv shell`
 
+`pip install pypiwin32`
+
 `pyinstaller server.spec`
 
