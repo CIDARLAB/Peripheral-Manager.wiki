@@ -20,5 +20,5 @@
 
 `pipenv shell`
 
-`pyinstaller server.spec
+`pyinstaller server.spec'
 
