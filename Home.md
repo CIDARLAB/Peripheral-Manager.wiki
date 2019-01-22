@@ -12,7 +12,7 @@
 
 `pip install pypiwin32`
 
-`pyinstaller server.py --onefile
+`pyinstaller server.py --onefile`
 
 ## Mac
 
@@ -20,5 +20,5 @@
 
 `pipenv shell`
 
-`pyinstaller server.spec'
+`pyinstaller server.spec`
 
